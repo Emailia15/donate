@@ -89,34 +89,47 @@
         }
         .remain-text span { color: #f78fb3; }
         
-        /* Стили для фиолетовой кнопки ЮMoney */
+        /* Стили для формы и полей ввода */
+        .donate-form {
+            background: #f4f4f4;
+            padding: 20px;
+            border-radius: 15px;
+            margin-top: 20px;
+        }
+        .donate-form p {
+            margin-top: 0;
+            font-weight: bold;
+            font-size: 16px;
+            color: #333;
+        }
+        .amount-input {
+            width: 100%;
+            padding: 12px;
+            font-size: 18px;
+            border: 2px solid #ccc;
+            border-radius: 8px;
+            box-sizing: border-box;
+            margin-bottom: 15px;
+            text-align: center;
+            font-weight: bold;
+        }
         .btn-yoomoney {
             display: block;
             background: linear-gradient(90deg, #8a2be2, #9400d3);
             color: white;
-            text-decoration: none;
+            border: none;
             padding: 18px 0;
             font-size: 18px;
             font-weight: bold;
             border-radius: 50px;
-            transition: opacity 0.3s;
             width: 100%;
-            box-sizing: border-box;
             box-shadow: 0 4px 15px rgba(138, 43, 226, 0.4);
-            margin-bottom: 10px;
-        }
-        .btn-yoomoney:hover {
-            opacity: 0.9;
+            cursor: pointer;
         }
         .qr-section {
             margin-top: 25px;
             border-top: 1px solid #eee;
             padding-top: 20px;
-        }
-        .qr-section p {
-            font-size: 14px;
-            color: #7f8c8d;
-            margin-bottom: 10px;
         }
         .qr-section img {
             border-radius: 10px;
@@ -157,23 +170,26 @@
 
             <div class="remain-text">ОСТАЛОСЬ СОБРАТЬ: <span>894 735 ₽</span></div>
             
-            <div class="qr-section">
-                <p style="font-weight: bold; font-size: 16px; color: #333; margin-bottom: 15px;">Перевод напрямую на ЮMoney:</p>
-                
-                <!-- Кнопка ЮMoney с правильной ссылкой -->
-                <a href="https://yoomoney.ru/to/4100119705284588" target="_blank" class="btn-yoomoney">
-                    Перевести на ЮMoney
-                </a>
+            <!-- Блок с формой оплаты -->
+            <div class="donate-form">
+                <p>Введите сумму для перевода:</p>
+                <!-- Форма отправляет данные напрямую в ЮMoney -->
+                <form method="POST" action="https://yoomoney.ru/quickpay/confirm.xml">
+                    <input type="hidden" name="receiver" value="4100119705284588">
+                    <input type="hidden" name="quickpay-form" value="donate">
+                    <input type="hidden" name="paymentType" value="AC"> <!-- AC = оплата картой -->
+                    
+                    <input type="number" name="sum" class="amount-input" placeholder="Например, 500" min="10" required>
+                    
+                    <button type="submit" class="btn-yoomoney">
+                        Перевести картой
+                    </button>
+                </form>
+            </div>
 
-                <p style="margin-bottom: 5px; margin-top: 20px;">Или отсканируйте QR-код в приложении банка:</p>
-                
-                <!-- Картинка QR-кода. Убедитесь, что файл yoomoney_qr.png загружен в репозиторий! -->
+            <div class="qr-section">
+                <p style="font-size: 14px; color: #7f8c8d; margin-bottom: 10px;">Или отсканируйте QR-код:</p>
                 <img src="yoomoney_qr.png" alt="QR-код ЮMoney">
-                
-                <p style="margin-top: 15px; font-size: 14px; color: #666;">
-                    Номер кошелька: <br>
-                    <strong style="font-size: 16px; color: #222;">4100119705284588</strong>
-                </p>
             </div>
         </div>
     </div>
