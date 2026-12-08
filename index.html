@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поддержать проект Call of Duty</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #121212;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            text-align: center;
+        }
+        .container {
+            background-color: #1e1e1e;
+            padding: 40px 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            max-width: 400px;
+            width: 90%;
+        }
+        h1 {
+            color: #ff5500; /* Оранжевый цвет Boosty */
+            margin-bottom: 10px;
+        }
+        p {
+            color: #aaaaaa;
+            line-height: 1.6;
+            margin-bottom: 30px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #ff5500;
+            color: white;
+            text-decoration: none;
+            padding: 15px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 8px;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        .btn:hover {
+            background-color: #e64a00;
+            transform: scale(1.05);
+        }
+        .qr {
+            margin-top: 30px;
+        }
+        .qr img {
+            border-radius: 10px;
+            width: 150px;
+            height: 150px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Поддержать проект</h1>
+        <p>Вы можете оформить ежемесячную подписку или сделать разовый донат.<br>Спасибо за вашу поддержку!</p>
+        
+        <!-- Ссылка на ваш Boosty (замените ник, если он другой) -->
+        <a href="https://boosty.to/marmishka777/donate" class="btn" target="_blank">
+            Поддержать на Boosty
+        </a>
+
+        <div class="qr">
+            <p>Или отсканируйте QR-код:</p>
+            <!-- Сюда мы добавим картинку QR-кода -->
+            <img src="qr.png" alt="QR-код Boosty">
+        </div>
+    </div>
+
+</body>
+</html>
+
