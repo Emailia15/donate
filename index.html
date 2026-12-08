@@ -3,79 +3,166 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Поддержать проект Call of Duty</title>
+    <title>Помощь Марку Шамину</title>
     <style>
         body {
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #121212;
-            color: #ffffff;
+            background-color: #fcf4f6;
+            color: #333;
+            margin: 0;
+            padding: 0;
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
-            margin: 0;
-            text-align: center;
+            min-height: 100vh;
         }
         .container {
-            background-color: #1e1e1e;
-            padding: 40px 20px;
-            border-radius: 15px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
-            max-width: 400px;
-            width: 90%;
+            background-color: #ffffff;
+            padding: 0 0 30px 0;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            max-width: 500px;
+            width: 95%;
+            text-align: center;
+            margin: 20px;
+            overflow: hidden;
+        }
+        .main-photo {
+            width: 100%;
+            height: auto;
+            max-height: 400px;
+            object-fit: cover;
+            border-bottom: 3px solid #f78fb3;
+        }
+        .content-padding {
+            padding: 20px 25px;
         }
         h1 {
-            color: #ff5500; /* Оранжевый цвет Boosty */
-            margin-bottom: 10px;
+            color: #222;
+            font-size: 28px;
+            margin: 0 0 15px 0;
+            text-align: left;
         }
-        p {
-            color: #aaaaaa;
-            line-height: 1.6;
-            margin-bottom: 30px;
+        .info-block {
+            text-align: left;
+            background-color: #f9f9f9;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 15px;
+            line-height: 1.5;
+            margin-bottom: 15px;
         }
+        .info-title {
+            color: #f78fb3;
+            font-weight: bold;
+            margin-bottom: 5px;
+            display: flex;
+            align-items: center;
+        }
+        .progress-container {
+            background-color: #f0e6e9;
+            border-radius: 10px;
+            height: 15px;
+            margin: 25px 0 10px 0;
+            overflow: hidden;
+        }
+        .progress-bar {
+            background: linear-gradient(90deg, #f78fb3, #a46fe6);
+            height: 100%;
+            width: 55%; /* 1105265 из 2000000 это примерно 55% */
+            border-radius: 10px;
+        }
+        .stats {
+            display: flex;
+            justify-content: space-between;
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 25px;
+        }
+        .stats .collected { color: #f78fb3; text-align: left; }
+        .stats .goal { color: #333; text-align: right; }
+        .remain-text {
+            text-align: left;
+            font-size: 16px;
+            margin-bottom: 20px;
+            font-weight: bold;
+        }
+        .remain-text span { color: #f78fb3; }
         .btn {
-            display: inline-block;
-            background-color: #ff5500;
+            display: block;
+            background: linear-gradient(90deg, #a46fe6, #f78fb3);
             color: white;
             text-decoration: none;
-            padding: 15px 30px;
+            padding: 18px 0;
             font-size: 18px;
             font-weight: bold;
-            border-radius: 8px;
-            transition: background-color 0.3s, transform 0.2s;
+            border-radius: 50px;
+            transition: opacity 0.3s;
+            width: 100%;
+            box-sizing: border-box;
+            box-shadow: 0 4px 15px rgba(247, 143, 179, 0.4);
         }
         .btn:hover {
-            background-color: #e64a00;
-            transform: scale(1.05);
+            opacity: 0.9;
         }
-        .qr {
-            margin-top: 30px;
+        .qr-section {
+            margin-top: 25px;
+            border-top: 1px solid #eee;
+            padding-top: 20px;
         }
-        .qr img {
+        .qr-section p {
+            font-size: 14px;
+            color: #7f8c8d;
+            margin-bottom: 10px;
+        }
+        .qr-section img {
             border-radius: 10px;
-            width: 150px;
-            height: 150px;
+            width: 130px;
+            height: 130px;
         }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <h1>Поддержать проект</h1>
-        <p>Вы можете оформить ежемесячную подписку или сделать разовый донат.<br>Спасибо за вашу поддержку!</p>
+        <!-- Фото Марка. Убедитесь, что файл называется mark.jpg и загружен в репозиторий -->
+        <img src="mark.jpg" alt="Марк Шамин" class="main-photo">
         
-        <!-- Ссылка на ваш Boosty (замените ник, если он другой) -->
-        <a href="https://boosty.to/marmishka777/donate" class="btn" target="_blank">
-            Поддержать на Boosty
-        </a>
+        <div class="content-padding">
+            <h1>Шамин Марк</h1>
+            
+            <div class="info-block">
+                <div class="info-title">🎗 Диагноз:</div>
+                15 лет., Остеосаркома подвздошной кости, 4 стадия с множественными метастазами в легких
+            </div>
 
-        <div class="qr">
-            <p>Или отсканируйте QR-код:</p>
-            <!-- Сюда мы добавим картинку QR-кода -->
-            <img src="qr.png" alt="QR-код Boosty">
+            <div class="info-block">
+                <div class="info-title">💊 Требуется лечение:</div>
+                Лечение и операция в клинике Шнайдер, Израиль (частичный сбор)
+            </div>
+
+            <div class="progress-container">
+                <div class="progress-bar"></div>
+            </div>
+            
+            <div class="stats">
+                <div class="collected">1105265 ₽<br>СОБРАНО</div>
+                <div class="goal">2 000 000 ₽<br>НУЖНО</div>
+            </div>
+
+            <div class="remain-text">ОСТАЛОСЬ СОБРАТЬ: <span>894 735 ₽</span></div>
+            
+            <!-- Ссылка на ваш Boosty. Если нужна карта, сюда можно вставить ссылку на СБП -->
+            <a href="https://boosty.to/marmishka777/donate" class="btn" target="_blank">
+                Помочь ребенку
+            </a>
+
+            <div class="qr-section">
+                <p>Или отсканируйте QR-код:</p>
+                <img src="qr.png" alt="QR-код для перевода">
+            </div>
         </div>
     </div>
 
 </body>
 </html>
-
